@@ -1,0 +1,817 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --title-font: "Roboto", sans-serif;
+    --sec-font: "Montserrat", sans-serif;
+    --primary-font: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding: 0 24px;
+    height: 80px;
+    box-shadow: 0 2px 2px rgb(202, 200, 200);
+    position: relative;
+    z-index: 99;
+}
+
+.header-title {
+    font-family: var(--title-font);
+    font-size: 28px;
+    font-weight: 800;
+    color: #1c1d1f;
+    cursor: pointer;
+}
+
+.header-title:hover {
+    color: #6d28d2;
+    border-bottom: 1px solid gray;
+}
+
+.header-link {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex: 1;
+    list-style: none;
+}
+
+.header-link a {
+    text-decoration: none;
+    font-family: var(--sec-font);
+    color: #1c1d1f;
+    font-size: 14px;
+    white-space: nowrap;
+    padding: 14px 14px;
+
+}
+
+.header-link a:hover {
+    color: #6d28d2;
+    background-color: rgba(237, 240, 238, 0.979);
+    border-radius: 10px;
+
+}
+
+.header-link li:nth-child(3) {
+    flex: 1;
+}
+
+.header-searchbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 40px;
+    padding: 0 18px;
+    border: solid 1px #9194ac;
+    border-radius: 40px;
+    background-color: #ffffff;
+}
+
+.header-searchbar i {
+    color: #696f73;
+    font-size: 14px;
+}
+
+.header-searchbar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    font-family: var(--primary-font);
+}
+
+.header-icon,
+.header-button {
+    display: contents;
+
+}
+
+.header-icon i:first-child {
+    order: 1;
+    font-size: 16px;
+    color: #1c1d1f;
+    cursor: pointer;
+    width: 50px;
+    padding: 14px 14px;
+    ;
+}
+
+.header-icon i:first-child:hover {
+    color: #6d28d2;
+    background-color: rgba(237, 240, 238, 0.979);
+    border-radius: 10px;
+}
+
+.login-btn {
+    order: 2;
+    height: 40px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: var(--primary-font);
+    color: #6d28d2;
+    border: solid 1px #6d28d2;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.login-btn:hover {
+    background-color: rega(109, 40, 210, 0.08);
+}
+
+.sign-btn {
+    order: 3;
+    height: 40px;
+    padding: 0px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: var(--primary-font);
+    color: #ffffff;
+    background-color: #6d28d2;
+    border: solid 1px #6d28d2;
+    border-radius: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.sign-btn:hover {
+    background-color: #b588e9;
+}
+
+.header-icon i:last-child {
+    order: 4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 15px 15px;
+    cursor: pointer;
+}
+
+.header-icon i:last-child:hover {
+    color: #6d28d2;
+    background-color: rgba(237, 240, 238, 0.979);
+    border-radius: 10px;
+}
+
+
+/*---Leran Image Section ---*/
+.learn-container {
+    
+    position: relative;
+    max-width: 1340px6;
+    margin: 0 auto 40px auto;
+    padding: 10px;
+}
+
+.learn-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.learn-img img {
+    height: auto;
+    object-fit: cover;
+}
+.learn-info{
+    position: absolute;
+    top: 50%;
+    left:22%;
+    transform: translateY(-50%);
+    background-color: #ffffff;
+    height: 145px;
+    padding: 24px 32px;
+     box-shadow: 0 2px 2px rgb(202, 200, 200);
+     border-radius: 15px;
+}
+.learn-title{
+    font-family: var(--primary-font);
+    font-size: 32px;
+    font-weight: 700;
+    color: #1c1d1f;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+.learn-desc{
+    font-family: var(--sec-font);
+    font-size: 16px;
+    color: #2d2f31;
+    line-height: 1.4;
+    padding-top: 10px;
+}
+
+/* ----- Coures Card Section-----*/
+.coures-container {
+    max-width: 1340px;
+    margin: 40px auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    font-family: sans-serif;
+}
+
+/* Left Side Text Section */
+.coures-info {
+    flex: 0 0 28%;
+}
+
+.coures-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #2d2f31;
+    margin-bottom: 16px;
+}
+
+.coures-title h2 span {
+    color: #5624d0; /* Udemy purple accent */
+}
+
+.coures-desc p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #6a6f73;
+}
+
+/* Right Side Cards Grid/Flex List */
+.coures-list {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Matches the 40px subtraction in calc() */
+}
+
+/* Individual Card Styling */
+.coures-card {
+    position: relative;
+    flex: 0 0 calc((100% - 40px) / 3);
+    height: 360px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgb(183, 238, 183);
+}
+
+.coures-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.coures-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Floating White Label Box Inside Card */
+
+.coures-card-info {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background-color: #ffffff;
+    padding: 16px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.coures-card-info p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2d2f31;
+}
+
+.coures-card-info i {
+    color: #2d2f31;
+    font-size: 14px;
+    transition: transform 0.2s ease;
+}
+
+.coures-card:hover .coures-card-info i {
+    transform: translateX(3px);
+}
+
+/*-----Trend Coures Section--*/
+
+/* Main Container */
+.trend-coures-container {
+  max-width: 1340px;
+  margin: 40px auto;
+  padding: 0 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #2d2f31;
+}
+
+/* Section Heading ("Trending courses") */
+h2.trend-coures-title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  color: #2d2f31;
+  letter-spacing: -0.02em;
+}
+
+/* 4-Column Responsive Grid */
+.trend-coures-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+/* Individual Card (with inner padding around image like screenshot) */
+.trend-coures-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #d1d7dc;
+  border-radius: 12px;
+  padding: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.trend-coures-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Rounded Inner Thumbnail Image */
+.trend-coures-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Card Course Title */
+h3.trend-coures-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 6px 0;
+  color: #2d2f31;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Instructor Name */
+.trend-coures-tech-name {
+  font-size: 0.78rem;
+  color: #6a6f73;
+  margin: 0 0 14px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Rating Badges & Price Wrapper */
+.trend-coures-raiting {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+}
+
+/* Base Pill Styling for all 3 rating buttons */
+.trend-rating-1,
+.trend-rating-2,
+.trend-rating-3 {
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+  line-height: 1.2;
+}
+
+/* Badge 1: Bestseller (Teal/Mint Green in screenshot) */
+.trend-rating-1 {
+  background-color: #c2e9eb;
+  color: #0d5257;
+  border: 1px solid #c2e9eb;
+  font-weight: 700;
+}
+
+/* Card 1 Override: Premium Badge (Udemy Purple in screenshot) */
+.trend-coures-card:first-child .trend-rating-1 {
+  background-color: #5022c3;
+  color: #ffffff;
+  border: 1px solid #5022c3;
+}
+
+/* Badge 2: Star Rating Box (White with thin grey border & orange icon) */
+.trend-rating-2 {
+  background-color: #ffffff;
+  border: 1px solid #d1d7dc;
+  color: #2d2f31;
+  font-weight: 600;
+}
+
+.trend-rating-2 i {
+  color: #e59819;
+}
+
+/* Badge 3: Rating Count Box (White with thin grey border) */
+.trend-rating-3 {
+  background-color: #ffffff;
+  border: 1px solid #d1d7dc;
+  color: #6a6f73;
+  font-weight: 400;
+}
+
+/* Price Row at Bottom */
+.trend-coures-amount {
+  width: 100%;
+  margin: 10px 0 2px 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2d2f31;
+}
+
+/*  Career Section ---*/
+.career-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 1340px;
+    gap: 24px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
+.career-title{
+    grid-column: 1 / -1;
+    font-family: var(--primary-font);
+    font-size: 32px;
+    font-weight: 700;
+    color: #1c1d1f;
+    margin-bottom: -14px;
+}
+.career-desc{
+    font-family: var(--sec-font);
+    grid-column: 1 / -1;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #595c73;
+}
+.career-card{
+    background-color: #ffff;
+    border: 1px solid #e5eaee;
+    border-radius: 14px;
+    padding: 16px;
+   transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.career-card:hover{
+    box-shadow: 0 4px 12px rgb(240, 230, 196);
+    transform: translateY(-2px);
+}
+.career-card img{
+    width: 100%;
+    height:355px;
+   object-fit:cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 12px;   
+}
+.card-title{
+    font-family: var(--primary-font);
+    font-size: 18px;
+    font-weight: 700;
+    color: #1c1d1f;
+    margin-bottom: 12px;
+}
+.career-rating{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+.rating-1, .career-rating-2{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    font-family: var(--sec-font);
+    font-weight: 700;
+    color: #595c73;
+    background-color: #ffffff;
+    border: 1px solid #d1d7dc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.rating-1 i{
+    color: #e79908;
+    font-size: 12px;
+}
+
+
+
+/* Footer Section--*/
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    background-color: #2a2b3f;
+    color: #ffffff;
+    padding: 40px 48px 28px 48px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-title h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer-sub-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-sub-title p {
+    font-size: 14px;
+    color: #e0e0e0;
+    cursor: pointer;
+    margin: 0;
+}
+
+.footer-sub-title p:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* Spans the divider across all 4 grid columns */
+.footer-container hr {
+    grid-column: 1 / -1;
+    border: none;
+    border-top: 1px solid #3e4143;
+    margin: 8px 0;
+}
+
+/* Spans the bottom bar across all 4 grid columns */
+.footer-bottom {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.footer-end-title {
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.footer-brand span {
+    font-size: 13px;
+    color: #d1d7dc;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #e0e0e0;
+    cursor: pointer;
+    margin: 0;
+}
+
+.footer-bottom p:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: #ffffff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-bottom button:hover {
+    text-decoration: underline;
+}
+
+/*---- Media Querys-----*/
+
+
+/* =========================================================
+   TABLET & SMALL DESKTOP VIEW (max-width: 1024px)
+   ========================================================= */
+@media screen and (max-width: 1024px) {
+    /* Header: Hide secondary links so search bar & buttons fit cleanly */
+    .header-link li:nth-child(2),
+    .header-link li:nth-child(4),
+    .header-link li:nth-child(5) {
+        display: none;
+    }
+
+    /* Hero Banner */
+    .learn-info {
+        left: 5%;
+        max-width: 420px;
+        height: auto;
+        padding: 20px 24px;
+    }
+
+    .learn-title {
+        font-size: 26px;
+    }
+
+    /* Skills / Courses Section: Stack text on top, 3 cards below */
+    .coures-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coures-info {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    .coures-list {
+        width: 100%;
+    }
+
+    /* Trending Courses: 2 columns instead of 4 */
+    .trend-coures-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Career Section: 2 columns instead of 3 */
+    .career-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Footer: 2 columns instead of 4 */
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 32px 24px;
+    }
+}
+
+/* =========================================================
+   MOBILE VIEW (max-width: 768px)
+   ========================================================= */
+@media screen and (max-width: 768px) {
+    /* Header: Compact spacing, hide search bar & extra links */
+    .header-container {
+        padding: 0 16px;
+        height: 64px;
+        gap: 10px;
+    }
+
+    .header-title {
+        font-size: 22px;
+    }
+
+    .header-link {
+        display: none;
+    }
+
+    .header-icon i:first-child {
+        margin-left: auto;
+        width: auto;
+        padding: 10px;
+    }
+
+    .login-btn,
+    .sign-btn {
+        height: 36px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .header-icon i:last-child {
+        display: none;
+    }
+
+    /* Hero Banner: Stack text box neatly below the image */
+    .learn-container {
+        padding: 0;
+        margin-bottom: 24px;
+    }
+
+    .learn-info {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-radius: 0;
+        padding: 20px 16px;
+        box-shadow: none;
+        border-bottom: 1px solid #d1d7dc;
+    }
+
+    .learn-title {
+        font-size: 24px;
+    }
+
+    .learn-desc {
+        font-size: 14px;
+    }
+
+    /* Skills / Courses Section: Horizontal swipeable cards on mobile */
+    .coures-container {
+        padding: 0 16px;
+        margin: 24px auto;
+        gap: 20px;
+    }
+
+    .coures-title h2 {
+        font-size: 24px;
+    }
+
+    .coures-list {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 12px;
+        gap: 14px;
+    }
+
+    .coures-card {
+        flex: 0 0 80%;
+        height: 300px;
+        scroll-snap-align: start;
+    }
+
+    /* Trending Courses: 1 column on mobile */
+    .trend-coures-container {
+        padding: 0 16px;
+        margin: 28px auto;
+    }
+
+    h2.trend-coures-title {
+        font-size: 1.4rem;
+    }
+
+    .trend-coures-list {
+        grid-template-columns: 1fr;
+    }
+
+    /* Career Section: 1 column on mobile */
+    .career-container {
+        grid-template-columns: 1fr;
+        padding: 0 16px;
+        margin: 28px auto;
+        gap: 16px;
+    }
+
+    .career-title {
+        font-size: 24px;
+    }
+
+    .career-card img {
+        height: 240px;
+    }
+
+    /* Footer: 1 column & stacked bottom bar */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 28px 16px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
